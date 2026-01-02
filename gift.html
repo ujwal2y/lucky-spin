@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Lucky Spin | Grand Prize</title>
+    <link rel="stylesheet" href="gift.css">
+
+    <style>
+        /* Share button styling (added safely) */
+        .share-section {
+            margin-top: 25px;
+            text-align: center;
+        }
+
+        .whatsapp-share {
+            display: inline-block;
+            padding: 12px 25px;
+            background: #25D366;
+            color: white;
+            text-decoration: none;
+            font-weight: bold;
+            border-radius: 25px;
+        }
+
+        .whatsapp-share:hover {
+            background: #1ebe5d;
+        }
+    </style>
+</head>
+<body>
+
+<header class="header">
+    <h1>🎉 Lucky Spin & Win 🎉</h1>
+    <p class="subtitle">Spin the wheel and grab the ultimate prize</p>
+</header>
+
+<main class="main-section">
+
+    <!-- Wheel Section -->
+    <section class="wheel-section">
+        <h2 class="section-title">Spin the Lucky Wheel</h2>
+
+        <div class="wheel-container">
+            <div class="pointer">▼</div>
+
+            <div id="wheel" class="wheel">
+                <span class="label l1">🎁 Surprise Box</span>
+                <span class="label l2">🎟️ Gift Voucher</span>
+                <span class="label l3">🎮 Gaming Mouse</span>
+                <span class="label l4">⌚ Smart Watch</span>
+                <span class="label l5">🎧 AirPods</span>
+                <span class="label l6 win">📱 iPhone 17</span>
+            </div>
+        </div>
+
+        <button id="spinBtn" class="spin-btn">SPIN NOW</button>
+    </section>
+
+    <!-- Result Section -->
+    <section class="result-section">
+        <p id="result" class="result-text"></p>
+
+        <a id="orderLink" href="gt.html" target="_blank" class="order-link">
+            👉 Click here to order your prize
+        </a>
+    </section>
+
+    <!-- Share Section -->
+    <section class="share-section">
+        <p>📢 Share this with your friends</p>
+
+        
+        <a href="https://wa.me/?text=Lucky%20Spin%20and%20Win%20iPhone%2017%0ASpin%20the%20wheel%20and%20win%20amazing%20prizes.%0AGrand%20Prize:%20iPhone%2017%0AClick%20here%20to%20spin:%20https://luckspin-event.com"
+   style="
+      display:inline-block;
+      padding:12px 25px;
+      background:#25D366;
+      color:white;
+      text-decoration:none;
+      font-weight:bold;
+      border-radius:25px;
+   ">
+   Share on WhatsApp
+</a>
+
+    </section>
+
+</main>
+
+<footer class="footer">
+    © 2025 Lucky Spin Event | All Rights Reserved
+</footer>
+
+<!-- Hidden Prize ID -->
+<input type="hidden" id="giftId" value="IPH17-SECRET-999">
+
+<script src="gift.js"></script>
+</body>
+</html>
